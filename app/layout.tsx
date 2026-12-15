@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: "MDC Learning Academy",
     images: [
       {
-        url: "/mdc-preview.jpg",
+        url: "/mdc-preview.jpg.png",
         width: 1200,
         height: 630,
         alt: "MDC Learning Academy — Admissions Now Open",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "MDC Learning Academy | Admissions Now Open",
     description:
       "Apply online for our Biostatistics programmes.",
-    images: ["/mdc-preview.jpg"],
+    images: ["/mdc-preview.jpg.png"],
   },
 };
 
